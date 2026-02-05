@@ -1,0 +1,26 @@
+/*** table ***/
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  font-size: 0.9rem;
+}
+
+.content table caption {
+  caption-side: bottom;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+.content th,
+.content td {
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.content thead {
+  background: color-mix(in srgb, var(--bg) 92%, var(--fg));
+}

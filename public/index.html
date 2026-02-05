@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/index.css" />
+
+    <title>CSS BF Universal</title>
+  </head>
+  <body>
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" />
+    <header class="app-header">
+      <nav class="app-menu">
+        <span
+          ><label for="sidebar-toggle" class="sidebar-button">❯</label>
+        </span>
+        <span class="app-title">CSS BF Universal</span>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="menu-burger">
+          <span class="sr-only">Menü öffnen</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="menu-items">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Data</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <aside class="app-sidebar">
+      <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Data</a>
+        <a href="#">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="app-content">
+      <article class="content">
+        <section
+          class="hero hero-wide"
+          data-variant="secondary"
+          style="
+            --hero-image: url(&quot;https://picsum.photos/seed/hero/1600/900&quot;);
+          "
+        >
+          <video
+            autoplay
+            muted
+            loop
+            playsinline
+            data-author="Diana Milena Rodriguez"
+          >
+            <source src="static/test.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-content">
+            <div class="hero-box bg">
+              <h1>Dashboard</h1>
+              <p>Alle Daten auf einen Blick</p>
+            </div>
+          </div>
+        </section>
+      </article>
+      <article class="content">
+        <header>
+          <h1>Überschrift</h1>
+          <p class="subtitle">Kurze Einordnung oder Abstract</p>
+        </header>
+        <p>
+          Langer Fließtext wird hier automatisch zentriert und auf eine gut
+          lesbare Breite begrenzt.
+        </p>
+
+        <blockquote
+          data-author="Walter Gropius"
+          data-source="Idee und Aufbau des Bauhauses, 1923"
+        >
+          Architektur beginnt dort, wo zwei Backsteine sorgfältig
+          zusammengesetzt werden.
+        </blockquote>
+
+        <p>
+          Pellentesque habitant morbi tristique senectus et netus et malesuada
+          fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae,
+          ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam
+          egestas semper. Aenean ultricies mi vitae est. Mauris placerat
+          eleifend leo.
+        </p>
+
+        <figure class="figure-wide">
+          <img
+            src="https://picsum.photos/seed/snow/1200/600"
+            alt="Snow theme"
+          />
+          <figcaption>
+            Abstrakte Architektur · Quelle: Openverse (Public Domain)
+          </figcaption>
+        </figure>
+
+        <p>
+          Architektur ist ein soziales Phänomen<sup class="ref" data-ref="1"
+            >[1]</sup
+          >
+          und folgt funktionalen Prinzipien<sup class="ref" data-ref="2"
+            >[2]</sup
+          >.
+        </p>
+
+        <p>
+          Inline Formel:
+          <span data-math>E = mc^2</span>
+        </p>
+
+        <p>Block Formel:</p>
+        <div data-math data-display="true">\int_0^\infty e^{-x} dx = 1</div>
+
+        <p>
+          Pythagoras:
+          <span data-math>a^2 + b^2 = c^2</span>
+        </p>
+
+        <p>
+          Verwende <code>git status</code>, um den aktuellen Zustand zu prüfen.
+        </p>
+
+        <pre><code>
+function hello() {
+  return "world";
+}
+</code></pre>
+
+        <dl>
+          <dt>Definition list</dt>
+          <dd>
+            Consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat.
+          </dd>
+          <dt>Lorem ipsum dolor sit amet</dt>
+          <dd>
+            Consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat.
+          </dd>
+        </dl>
+
+        <hr />
+        <ul>
+          <li>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</li>
+          <li>Aliquam tincidunt mauris eu risus.</li>
+          <li>Vestibulum auctor dapibus neque.</li>
+        </ul>
+
+        <figure>
+          <img
+            src="https://picsum.photos/seed/snow/1200/600"
+            alt="Snow theme"
+          />
+          <figcaption>
+            Abstrakte Architektur · Quelle: Openverse (Public Domain)
+          </figcaption>
+        </figure>
+
+        <ul>
+          <li>
+            Morbi in sem quis dui placerat ornare. Pellentesque odio nisi,
+            euismod in, pharetra a, ultricies in, diam. Sed arcu. Cras
+            consequat.
+          </li>
+          <li>
+            Praesent dapibus, neque id cursus faucibus, tortor neque egestas
+            augue, eu vulputate magna eros eu erat. Aliquam erat volutpat. Nam
+            dui mi, tincidunt quis, accumsan porttitor, facilisis luctus, metus.
+          </li>
+          <li>
+            Phasellus ultrices nulla quis nibh. Quisque a lectus. Donec
+            consectetuer ligula vulputate sem tristique cursus. Nam nulla quam,
+            gravida non, commodo a, sodales sit amet, nisi.
+          </li>
+          <li>
+            Pellentesque fermentum dolor. Aliquam quam lectus, facilisis auctor,
+            ultrices ut, elementum vulputate, nunc.
+          </li>
+        </ul>
+        <ol>
+          <li>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</li>
+          <li>Aliquam tincidunt mauris eu risus.</li>
+          <li>Vestibulum auctor dapibus neque.</li>
+        </ol>
+
+        <nav>
+          <ul>
+            <li>
+              <a href="#nowhere" title="Lorum ipsum dolor sit amet">Lorem</a>
+            </li>
+            <li>
+              <a href="#nowhere" title="Aliquam tincidunt mauris eu risus"
+                >Aliquam</a
+              >
+            </li>
+            <li>
+              <a href="#nowhere" title="Morbi in sem quis dui placerat ornare"
+                >Morbi</a
+              >
+            </li>
+            <li>
+              <a
+                href="#nowhere"
+                title="Praesent dapibus, neque id cursus faucibus"
+                >Praesent</a
+              >
+            </li>
+            <li>
+              <a href="#nowhere" title="Pellentesque fermentum dolor"
+                >Pellentesque</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <form action="#" method="post">
+          <div>
+            <label for="name">Text Input:</label>
+            <input type="text" name="name" id="name" value="" tabindex="1" />
+          </div>
+
+          <div>
+            <h4 class="label">Radio Button Choice</h4>
+            <input
+              type="radio"
+              name="radio-choice-1"
+              id="radio-choice-1"
+              tabindex="2"
+              value="choice-1"
+            />
+            <label for="radio-choice-1">Choice 1</label>
+            <input
+              type="radio"
+              name="radio-choice-1"
+              id="radio-choice-2"
+              tabindex="3"
+              value="choice-2"
+            />
+            <label for="radio-choice-2">Choice 2</label>
+          </div>
+
+          <div>
+            <label for="select-choice">Select Dropdown Choice:</label>
+            <select name="select-choice" id="select-choice">
+              <option value="Choice 1">Choice 1</option>
+              <option value="Choice 2">Choice 2</option>
+              <option value="Choice 3">Choice 3</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="textarea">Textarea:</label>
+            <textarea
+              cols="40"
+              rows="8"
+              name="textarea"
+              id="textarea"
+            ></textarea>
+          </div>
+
+          <div>
+            <label for="checkbox">Checkbox:</label>
+            <input type="checkbox" name="checkbox" id="checkbox" />
+          </div>
+
+          <div>
+            <h2 class="label">Checkbox:</h2>
+            <input type="checkbox" name="checkbox" id="checkbox" />
+            <label for="checkbox">Whatever</label>
+          </div>
+
+          <div>
+            <label for="range">Range:</label>
+            <input
+              type="range"
+              id="range"
+              name="range"
+              min="0"
+              max="100"
+              value="50"
+            />
+          </div>
+
+          <div>
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date" />
+          </div>
+
+          <div>
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time" />
+          </div>
+
+          <div>
+            <label for="file">File:</label>
+            <input type="file" id="file" name="file" />
+          </div>
+
+          <div>
+            <h2 class="label">DropBox:</h2>
+            <div class="dropzone">Dateien hier ablegen oder klicken</div>
+          </div>
+
+          <div>
+            <input type="submit" value="Submit" />
+          </div>
+        </form>
+
+        <div class="flow align" style="--cols: 4">
+          <button class="btn-primary">Save</button>
+          <button class="btn-secondary">Delete</button>
+          <button class="btn-success">OK</button>
+          <button class="btn-neutral">Cancel</button>
+        </div>
+
+        <table>
+          <caption>
+            Schülerstatistik · Stand 2026
+          </caption>
+
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Klasse</th>
+              <th>Status</th>
+              <th>Punkte</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Müller</td>
+              <td>5a</td>
+              <td>aktiv</td>
+              <td>42</td>
+            </tr>
+            <tr>
+              <td>Schmidt</td>
+              <td>5b</td>
+              <td>aktiv</td>
+              <td>38</td>
+            </tr>
+            <tr>
+              <td>Weber</td>
+              <td>5a</td>
+              <td>abgemeldet</td>
+              <td>–</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <ol class="tasks">
+          <li>
+            Aufgabe 1
+            <ol>
+              <li>
+                Bestimme die Nullstellen der Funktion.
+
+                <details class="solution">
+                  <summary>Lösung anzeigen</summary>
+
+                  <p>Die Nullstellen erhält man durch Faktorisierung:</p>
+
+                  <pre><code>
+f(x) = (x - 2)(x + 1)
+      </code></pre>
+
+                  <p>Also: x = 2 und x = −1</p>
+                </details>
+              </li>
+              <li>
+                Teil a
+
+                <details class="solution">
+                  <summary>Lösung</summary>
+                  <p>Ergebnis: 42</p>
+                </details>
+              </li>
+
+              <li>
+                Teil b
+
+                <details class="solution">
+                  <summary>Lösung</summary>
+                  <p>Ergebnis: 13</p>
+                </details>
+              </li>
+            </ol>
+          </li>
+        </ol>
+
+        <button class="btn-primary">Save</button>
+        <button class="btn-secondary">Delete</button>
+        <button class="btn-success">OK</button>
+        <button class="btn-neutral">Cancel</button>
+
+        <footer class="references">
+          <h2>Literatur</h2>
+
+          <ol>
+            <li id="ref-1">
+              Walter Gropius.
+              <em>Idee und Aufbau des Bauhauses</em>. Bauhausbücher, 1923.
+            </li>
+            <li id="ref-2">
+              Nikolaus Pevsner.
+              <em>Pioneers of Modern Design</em>. Penguin Books, 1936.
+            </li>
+          </ol>
+        </footer>
+      </article>
+      <div class="content">
+        <div class="flow" style="--cols: 3">
+          <a href="#null" class="card card-link">
+            <img
+              src="https://picsum.photos/seed/card1/600/400"
+              alt="Zufallsbild"
+              class="card-media"
+            />
+            <div class="card-body">
+              <h3>Karte 1</h3>
+              <p class="card-desc">Kurzbeschreibung oder Inhalt.</p>
+              <span class="card-more">Mehr →</span>
+            </div>
+          </a>
+
+          <a href="#null" class="card card-link">
+            <img
+              src="https://picsum.photos/seed/card2/600/400"
+              alt="Zufallsbild"
+              class="card-media"
+            />
+            <div class="card-body">
+              <h3>Karte 2</h3>
+              <p class="card-desc">Weitere Beschreibung.</p>
+              <span class="card-more">Mehr →</span>
+            </div>
+          </a>
+
+          <a href="#null" class="card card-link">
+            <img
+              src="https://picsum.photos/seed/card3/600/400"
+              alt="Zufallsbild"
+              class="card-media"
+            />
+            <div class="card-body">
+              <h3>Karte 3</h3>
+              <p class="card-desc">
+                Langer Beschreibungstext, der automatisch auf drei Zeilen
+                begrenzt wird. Lorem ipsum dolor sit, amet consectetur
+                adipisicing elit. Illum debitis quo maiores cumque commodi illo
+                necessitatibus ipsum nostrum deserunt fugiat ullam iure
+                similique dolorem officiis voluptatibus, minus nisi eius itaque.
+              </p>
+              <span class="card-more">Mehr →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span class="footer-meta">© 2026 Benjamin Benno Falkner</span>
+      <nav class="footer-nav">
+        <a href="#null">Impress</a>
+        <a href="#null">Privacy</a>
+        <a href="#null">Contact</a>
+      </nav>
+    </footer>
+
+    <!-- esbuild live reload -->
+    <script>
+      new EventSource("/esbuild").addEventListener("change", () =>
+        location.reload(),
+      );
+    </script>
+  </body>
+</html>

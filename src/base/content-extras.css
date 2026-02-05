@@ -1,0 +1,215 @@
+/*** content extra ***/
+.content blockquote {
+  margin: 2.5rem 0;
+  padding: 1.5rem 1.75rem;
+
+  border-left: 3px solid var(--accent);
+
+  background: color-mix(in srgb, var(--bg) 96%, var(--fg));
+
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.content blockquote::after {
+  content: attr(data-author) " — " attr(data-source);
+
+  display: block;
+  margin-top: 1rem;
+
+  text-align: right;
+  font-style: normal;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.content blockquote:not([data-author])::after {
+  content: attr(data-source);
+}
+
+.content blockquote:not([data-source])::after {
+  content: attr(data-author);
+}
+
+/*** figure ***/
+.content figure {
+  margin: 2.5rem 0;
+}
+
+.content figure img {
+  max-width: 100%;
+  width: 100%;
+  display: block;
+}
+
+.content figure figcaption {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.content .figure-wide {
+  width: 100vw;
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+
+/*** references ***/
+.content .ref {
+  font-size: 0.75em;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.content .ref:hover {
+  text-decoration: underline;
+}
+.content .ref::before {
+  content: "[";
+}
+.content .ref::after {
+  content: "]";
+}
+
+.references {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.references h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.references ol {
+  padding-left: 1.5rem;
+}
+
+.references li {
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--fg);
+}
+
+.content > header {
+  margin-bottom: 2rem;
+}
+
+.content > header p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.content hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 3rem 0;
+}
+
+.content code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+.content pre {
+  margin: 2rem 0;
+  padding: 1rem;
+  overflow-x: auto;
+  background: color-mix(in srgb, var(--bg) 92%, var(--fg));
+}
+
+.content pre code {
+  display: block;
+}
+
+.content a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.content a:hover {
+  text-decoration: underline;
+}
+
+.content del {
+  color: var(--muted);
+}
+
+/*********************/
+
+/*** flow ***/
+.flow {
+  --cols: 4;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, calc(100% / var(--cols))), 1fr)
+  );
+  gap: var(--space);
+}
+
+.flow.align {
+  align-items: stretch;
+}
+
+.flow.end {
+  justify-items: end;
+}
+
+.flow .span-all {
+  grid-column: 1 / -1;
+}
+
+/************************/
+
+/*** task ***/
+.content ol.tasks {
+  list-style-type: decimal;
+}
+
+.content ol.tasks > li > ol {
+  list-style-type: lower-alpha;
+}
+
+.content ol.tasks ol ol {
+  list-style-type: lower-roman;
+}
+
+.content ol.tasks > li {
+  margin-bottom: 1.5rem;
+}
+
+.content ol.tasks ol {
+  margin-top: 0.5rem;
+}
+
+.content details.solution {
+  margin-top: 0.75rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--border);
+}
+
+.content details.solution > summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.content details > summary:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.content details.solution[open] > summary {
+  color: var(--fg);
+}
+
+.content summary {
+  list-style: none;
+}
+
+.content summary::-webkit-details-marker {
+  display: none;
+}

@@ -1,0 +1,86 @@
+/*********************/
+/*** content ***/
+.content {
+  max-width: 68ch;
+  margin: 0 auto;
+  padding: 0 var(--space);
+}
+
+.content > *:first-child {
+  margin-top: 0;
+}
+
+.content > *:last-child {
+  margin-bottom: 0;
+}
+
+.content h1,
+.content h2,
+.content h3,
+.content h4 {
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  margin: 2.5rem 0 1rem;
+}
+
+.content h1 {
+  font-size: 2rem;
+}
+
+.content h2 {
+  margin-top: 3rem;
+}
+.content h3 {
+  margin-top: 2rem;
+}
+.content h4 {
+  margin-top: 1.5rem;
+}
+
+.content p {
+  line-height: 1.6;
+  margin: 1rem 0;
+  color: var(--fg);
+}
+
+.content ul,
+.content ol {
+  margin: 1.25rem 0 1.25rem 1.5rem;
+  padding: 0;
+}
+
+.content li {
+  margin: 0.5rem 0;
+}
+
+.content dl {
+  margin: 1.5rem 0;
+}
+
+.content dt {
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+.content dd {
+  margin: 0.25rem 0 0.75rem 1.5rem;
+  color: var(--muted);
+}
+
+.content nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+  display: flex;
+  gap: var(--space);
+  flex-wrap: wrap;
+}
+
+.content nav a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.content nav a:hover {
+  text-decoration: underline;
+}

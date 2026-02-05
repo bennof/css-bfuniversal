@@ -1,0 +1,132 @@
+/*** settings ***/
+
+:root {
+  /* Light palette */
+  --c-light-bg: #fafafa;
+  --c-light-fg: #111;
+  --c-light-muted: #666;
+  --c-light-accent: #4d87ad;/*005fcc/4d87ad*/
+  --c-light-border: #ddd;
+
+  /* Dark palette */
+  --c-dark-bg: #0f0f0f;
+  --c-dark-fg: #f0f0f0;
+  --c-dark-muted: #999;
+  --c-dark-accent: #6c99c8;/*4da3ff*/
+  --c-dark-border: #2a2a2a;
+
+  /* Secondary (red / magenta) */
+  --c-light-secondary: #d640bf;/*f233ce*/
+  --c-dark-secondary: #f233ce;/*d640bf*/
+
+  /* Success (green) */
+  --c-light-success: #93c864;/*AAD172*/
+  --c-dark-success: #AAD172;/*93c864*/
+
+  /* Neutral (explicit grey for UI) */
+  --c-light-neutral: #e5e5e5;
+  --c-dark-neutral: #2e2e2e;
+
+  /* Spacing & layout */
+  --space: 1rem;
+  --space-lg: 2rem;
+  --header-height: 3.5rem;
+  --footer-height: 2.5rem;
+
+  /* Typography */
+  --font-main: system-ui, -apple-system, sans-serif;
+
+  /* hover animation */
+  --hover-duration: 160ms;
+  --hover-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Shadow */
+  --drop-shadow: 1px 1px 2px 0px color-mix(in srgb, var(--fg) 40%, transparent);
+}
+
+
+
+:root {
+  --bg: var(--c-light-bg);
+  --fg: var(--c-light-fg);
+  --muted: var(--c-light-muted);
+  --accent: var(--c-light-accent);
+  --border: var(--c-light-border);
+  --secondary: var(--c-light-secondary);
+  --success: var(--c-light-success);
+  --neutral: var(--c-light-neutral);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]),
+  :root[data-theme="system"] {
+    --bg: var(--c-dark-bg);
+    --fg: var(--c-dark-fg);
+    --muted: var(--c-dark-muted);
+    --accent: var(--c-dark-accent);
+    --border: var(--c-dark-border);
+    --secondary: var(--c-dark-secondary);
+    --success: var(--c-dark-success);
+    --neutral: var(--c-dark-neutral);
+  }
+}
+
+:root[data-theme="light"] {
+  --bg: var(--c-light-bg);
+  --fg: var(--c-light-fg);
+  --muted: var(--c-light-muted);
+  --accent: var(--c-light-accent);
+  --border: var(--c-light-border);
+  --secondary: var(--c-light-secondary);
+  --success: var(--c-light-success);
+  --neutral: var(--c-light-neutral);
+}
+
+:root[data-theme="dark"] {
+  --bg: var(--c-dark-bg);
+  --fg: var(--c-dark-fg);
+  --muted: var(--c-dark-muted);
+  --accent: var(--c-dark-accent);
+  --border: var(--c-dark-border);
+  --secondary: var(--c-dark-secondary);
+  --success: var(--c-dark-success);
+  --neutral: var(--c-dark-neutral);
+}
+
+:root {
+  --grad-primary: linear-gradient(
+    120deg,
+    var(--accent),
+    color-mix(in srgb, var(--accent) 40%, var(--bg))
+  );
+
+  --grad-secondary: linear-gradient(
+    120deg,
+    var(--secondary),
+    color-mix(in srgb, var(--secondary) 70%, var(--bg))
+  );
+
+  --grad-success: linear-gradient(
+    120deg,
+    var(--success),
+    color-mix(in srgb, var(--success) 70%, var(--bg))
+  );
+
+  --grad-neutral: linear-gradient(
+    120deg,
+    var(--neutral),
+    color-mix(in srgb, var(--neutral) 70%, var(--bg))
+  );
+}
+
+/*** gobal ***/
+* {
+  box-sizing: border-box;
+}
+
+:where(a, button, input, select, textarea, .card, .dropzone) {
+  transition: color var(--hover-duration) var(--hover-ease),
+    background var(--hover-duration) var(--hover-ease),
+    border-color var(--hover-duration) var(--hover-ease),
+    box-shadow var(--hover-duration) var(--hover-ease);
+}

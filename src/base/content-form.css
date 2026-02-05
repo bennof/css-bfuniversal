@@ -1,0 +1,183 @@
+/*** form ***/
+.content form {
+  margin: 2.5rem 0;
+}
+
+.content form > div {
+  margin-bottom: 1.25rem;
+}
+
+.content label,
+.content .label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.content input,
+.content select,
+.content textarea {
+  width: 100%;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--fg);
+  font-family: inherit;
+  border-width: 1px;
+}
+
+.content textarea {
+  resize: vertical;
+  min-height: 6rem;
+}
+
+.content input[type="radio"],
+.content input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.4rem;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
+
+.content input[type="radio"] + label,
+.content input[type="checkbox"] + label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0;
+  padding-right: 1rem;
+  color: var(--fg);
+  cursor: pointer;
+}
+
+.content input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  background: transparent;
+  margin: 0.75rem 0;
+  border: none;
+  outline: none;
+}
+
+.content input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  background: var(--border);
+}
+
+.content input[type="range"]::-moz-range-track {
+  height: 4px;
+  background: var(--border);
+}
+
+.content input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: none;
+}
+
+.content input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: none;
+}
+
+.content button,
+.content input[type="submit"] {
+  background: var(--accent);
+  color: var(--bg);
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.content button:hover,
+.content input[type="submit"]:hover {
+  opacity: 0.9;
+  box-shadow: var(--drop-shadow);
+}
+
+.content button:focus,
+.content input[type="submit"]:focus {
+  box-shadow: var(--drop-shadow);
+}
+
+.content .btn-primary {
+  background: var(--accent);
+}
+
+.content .btn-secondary {
+  background: var(--secondary);
+}
+
+.content .btn-success {
+  background: var(--success);
+}
+
+.content .btn-neutral {
+  background: var(--neutral);
+  color: var(--fg);
+  border: 1px solid var(--border);
+}
+
+.content input:hover,
+.content select:hover,
+.content textarea:hover {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: var(--drop-shadow);
+  border-width: 1px;
+}
+
+.content input:focus,
+.content select:focus,
+.content textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+  border-width: 1px;
+}
+
+.content input:focus-visible,
+.content select:focus-visible,
+.content textarea:focus-visible {
+  outline: none;
+  outline-width: 0px;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+  border-width: 1px;
+}
+
+.content input:disabled,
+.content select:disabled,
+.content textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.content .dropzone {
+  border: 1px dashed var(--border);
+  padding: 2rem;
+  text-align: center;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--bg) 96%, var(--fg));
+  transition: border-color 0.2s ease, background 0.2s ease;
+  font-size: 0.8rem;
+}
+
+.content .dropzone:hover,
+.content .dropzone.dragover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 6%, var(--bg));
+  color: var(--fg);
+  box-shadow: var(--drop-shadow);
+}
